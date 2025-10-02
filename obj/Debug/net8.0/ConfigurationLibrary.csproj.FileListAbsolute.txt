@@ -1,0 +1,12 @@
+C:\Projeler\ConfigurationLibrary\ConfigurationLibrary\bin\Debug\net8.0\ConfigurationLibrary.deps.json
+C:\Projeler\ConfigurationLibrary\ConfigurationLibrary\bin\Debug\net8.0\ConfigurationLibrary.dll
+C:\Projeler\ConfigurationLibrary\ConfigurationLibrary\bin\Debug\net8.0\ConfigurationLibrary.pdb
+C:\Projeler\ConfigurationLibrary\ConfigurationLibrary\obj\Debug\net8.0\ConfigurationLibrary.csproj.AssemblyReference.cache
+C:\Projeler\ConfigurationLibrary\ConfigurationLibrary\obj\Debug\net8.0\ConfigurationLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projeler\ConfigurationLibrary\ConfigurationLibrary\obj\Debug\net8.0\ConfigurationLibrary.AssemblyInfoInputs.cache
+C:\Projeler\ConfigurationLibrary\ConfigurationLibrary\obj\Debug\net8.0\ConfigurationLibrary.AssemblyInfo.cs
+C:\Projeler\ConfigurationLibrary\ConfigurationLibrary\obj\Debug\net8.0\ConfigurationLibrary.csproj.CoreCompileInputs.cache
+C:\Projeler\ConfigurationLibrary\ConfigurationLibrary\obj\Debug\net8.0\ConfigurationLibrary.dll
+C:\Projeler\ConfigurationLibrary\ConfigurationLibrary\obj\Debug\net8.0\refint\ConfigurationLibrary.dll
+C:\Projeler\ConfigurationLibrary\ConfigurationLibrary\obj\Debug\net8.0\ConfigurationLibrary.pdb
+C:\Projeler\ConfigurationLibrary\ConfigurationLibrary\obj\Debug\net8.0\ref\ConfigurationLibrary.dll
